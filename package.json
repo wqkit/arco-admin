@@ -63,7 +63,7 @@
     "@noble/hashes": "^1.8.0",
     "@visactor/vchart": "^1.13.8",
     "@visactor/vchart-arco-theme": "^1.12.2",
-    "@vueuse/core": "^13.1.0",
+    "@vueuse/core": "^13.9.0",
     "axios": "^1.8.4",
     "crypto-js": "^4.2.0",
     "dayjs": "^1.11.13",
